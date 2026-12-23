@@ -27,7 +27,7 @@ def home():
     <html>
       <head><title>Expense Tracker - {total:.2f}</title></head>
       <body style='font-family:Arial; margin:40px'>
-        <h1>Namma Family Expense Total Tracker - {total:.2f} </h1>
+        <h1>Family Expense Total Tracker - {total:.2f} </h1>
         <h2>Add New </h2>
         <form method='post'>
           <input name='title' placeholder='Expense name' required>
