@@ -25,7 +25,7 @@ def home():
 
     return f"""
     <html>
-      <head><title>Expense Tracker</title></head>
+      <head><title>Expense Tracker - {total:.2f}</title></head>
       <body style='font-family:Arial; margin:40px'>
         <h1>Expense Tracker</h1>
         <form method='post'>
